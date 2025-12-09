@@ -1,0 +1,22 @@
+
+{
+  "short_name": "Nutriqs",
+  "name": "Nutriqs: Viral Health AI",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2913/2913465.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2913/2913465.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#F9F9F9",
+  "background_color": "#F9F9F9",
+  "orientation": "portrait"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Nutriqs PWA",
+  "description": "Mobile-First Viral Health PWA featuring AI food analysis, gamification, and local-first architecture.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
